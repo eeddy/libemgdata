@@ -40,7 +40,7 @@ function Main() {
               target="_blank"
               rel="noreferrer"
             >
-              Documentation
+              Get Started
             </a>
             <Link className="hero_button secondary" to="/datasets">
               Datasets

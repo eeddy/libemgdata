@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from 'react-router-dom';
 import AppBar from '@mui/material/AppBar';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
@@ -60,6 +61,11 @@ function Navigation({parentToChild, modeChange, navItems = []}: any) {
       <p className="mobile-menu-top"><ListIcon/>Menu</p>
       <Divider />
       <List>
+        <ListItem disablePadding>
+          <ListItemButton component={Link} to="/" sx={{ textAlign: 'center' }}>
+            <ListItemText primary="Home" />
+          </ListItemButton>
+        </ListItem>
         {navItems.map((item: string[]) => (
           <ListItem key={item[0]} disablePadding>
             <ListItemButton sx={{ textAlign: 'center' }} onClick={() => scrollToSection(item[1])}>
@@ -94,6 +100,9 @@ function Navigation({parentToChild, modeChange, navItems = []}: any) {
           )}
           {hasNavItems && (
             <Box sx={{ display: { xs: 'none', sm: 'block' } }}>
+              <Button component={Link} to="/" sx={{ color: '#fff' }}>
+                Home
+              </Button>
               {navItems.map((item: string[]) => (
                 <Button key={item[0]} onClick={() => scrollToSection(item[1])} sx={{ color: '#fff' }}>
                   {item[0]}
