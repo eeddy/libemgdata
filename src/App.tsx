@@ -1,16 +1,7 @@
 import React, { useState, useEffect } from "react";
-import { BrowserRouter, Routes, Route, useNavigate, useParams } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useParams } from 'react-router-dom';
 
-import {
-  Main,
-  ClassificationDatasets,
-  RegressionDatasets,
-  Navigation,
-  Footer,
-  Example,
-  Leaderboard,
-} from "./components";
-import FadeIn from './components/FadeIn';
+import { Home, Datasets } from "./pages";
 import './index.scss';
 
 const Redirect = () => {
@@ -63,20 +54,8 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={
-          <div className={`main-container ${mode === 'dark' ? 'dark-mode' : 'light-mode'}`}>
-            <Navigation parentToChild={{ mode }} modeChange={handleModeChange} />
-            <FadeIn transitionDuration={700}>
-              <Main />
-              <ClassificationDatasets />
-              <RegressionDatasets />
-              <Example language="python" />
-              <br />
-              <Leaderboard mode={mode} />
-            </FadeIn>
-            <Footer />
-          </div>
-        } />
+        <Route path="/" element={<Home mode={mode} modeChange={handleModeChange} />} />
+        <Route path="/datasets" element={<Datasets mode={mode} modeChange={handleModeChange} />} />
         <Route path="/:redirect" element={<Redirect />} />
       </Routes>
     </BrowserRouter>

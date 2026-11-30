@@ -1,4 +1,12 @@
-# LibEMG Dataset Page
+# LibEMG Website
+
+The site for [LibEMG](https://libemg.github.io/libemg/), an open-source Python toolkit for EMG.
+
+- `/` is the landing page: the toolkit on one side, the datasets module on the other.
+- `/datasets` is the dataset catalogue, example code, and leaderboard.
+- The toolkit itself is documented separately at https://libemg.github.io/libemg/.
+
+Pages live in `src/pages`, shared sections in `src/components`.
 
 ## Adding to the Leaderboard 
 

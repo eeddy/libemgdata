@@ -26,7 +26,7 @@ const CodeSnippet: React.FC<CodeSnippetProps> = ({language }) => {
         margin: '40px auto',
         textAlign: 'center'
       }}>
-        <h1 style={{ float: 'left' }}>Example Code</h1>
+        <h1 style={{ float: 'left' }}>Example: Benchmarking with LibEMG</h1>
         <br/>
         <pre style={{ textAlign: 'left', clear: 'both' }} className={`language-${language}`}>
           <code

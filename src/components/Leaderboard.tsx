@@ -36,7 +36,6 @@ const Leaderboard: React.FC<LeaderboardProps> = ({ mode }) => {
   });
 
   const [dataset, setDataset] = useState('DS1');
-  const [data, setData] = useState<Data>({ results: [] });
   const [rows, setRows] = useState<LeaderboardRow[]>([]);
   const [datasets, setDatasets] = useState<string[]>([]);
 
@@ -45,7 +44,6 @@ const Leaderboard: React.FC<LeaderboardProps> = ({ mode }) => {
       try {
         const response = await fetch('../datasets.json');
         const data: Data = await response.json();
-        setData(data);
 
         const allDatasets: string[] = [];
         data.results.forEach((result) => {

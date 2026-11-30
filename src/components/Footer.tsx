@@ -1,5 +1,7 @@
 import React from "react";
+import ArticleIcon from '@mui/icons-material/Article';
 import GitHubIcon from '@mui/icons-material/GitHub';
+import { DOCS_URL } from './Main';
 import '../assets/styles/Footer.scss'
 
 function Footer() {
@@ -7,8 +9,9 @@ function Footer() {
     <footer>
       <div>
         <a href="https://github.com/libemg" target="_blank" rel="noreferrer"><GitHubIcon/></a>
+        <a href={DOCS_URL} target="_blank" rel="noreferrer"><ArticleIcon/></a>
       </div>
-      <p>LibEMG Datasets</p>
+      <p>LibEMG, an open-source Python toolkit for EMG.</p>
     </footer>
   );
 }
