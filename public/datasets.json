@@ -119,6 +119,15 @@
       "performance": {
           "DS15": 82.49821249437832
       }
+    },
+    {
+      "name": "WABOTech",
+      "model": "Shrinkage LDA (WENG)",
+      "code": "https://github.com/Wallyxzhang/WABOTech-LibEMG-DS8-CD/tree/8b670bceca87ef1c6f1296a9131de5a46802e75e",
+      "paper": "TBD",
+      "performance": {
+        "DS8-CD": 66.78516527685157
+      }
     }
   ]
 }
